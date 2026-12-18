@@ -1,0 +1,11 @@
+小夹 · ClippyMate    |    个人桌面助手，非微软产品
+Clippit / Clippy • Microsoft Office Assistant
+
+动画、角色与原始音效归 Microsoft 及相应权利人所有。
+本机素材取自 clippyjs 0.1.0 的 Clippy 资源，由其项目及前身整理。
+上游代码许可见 LICENCE.txt。该许可不覆盖角色与媒体素材。
+https://www.npmjs.com/package/clippyjs/v/0.1.0
+https://github.com/clippyjs/clippy.js
+https://github.com/pithings/clippy
+原始动画师的回顾 https://www.youtube.com/watch?v=YObNc2jbD0k
+动作参考 https://learn.microsoft.com/en-us/windows/win32/lwef/the-office-animation-set
